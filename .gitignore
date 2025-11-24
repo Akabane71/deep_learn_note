@@ -9,3 +9,22 @@ wheels/
 # Virtual environments
 .venv
 .idea
+Transformer/data/corpus.ch
+Transformer/data/corpus.en
+.gitignore
+Transformer/tokenizer/chn.model
+Transformer/tokenizer/chn.vocab
+Transformer/tokenizer/eng.vocab
+Transformer/tokenizer/eng.model
+Transformer/weights/transformer_model.pth
+Transformer/run/train/exp/weights/best_bleu_26.30.pth
+OpenVINO_exp/yolo11n_openvino_model/metadata.yaml
+OpenVINO_exp/yolo11n_openvino_model/yolo11n.bin
+OpenVINO_exp/yolo11n_openvino_model/yolo11n.xml
+OpenVINO_exp/yolo11n-pose_openvino_model/yolo11n-pose.xml
+OpenVINO_exp/yolo11n-pose_openvino_model/yolo11n-pose.bin
+OpenVINO_exp/yolo11n-pose_openvino_model/metadata.yaml
+OpenVINO_exp/yolo11n.pt
+OpenVINO_exp/yolo11n-pose.pt
+Finetune_llm/cat_girl/data/nekoqa_train_samples.json
+Finetune_llm/cat_girl/data/nekoqa.json

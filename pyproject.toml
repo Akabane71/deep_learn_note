@@ -5,9 +5,16 @@ description = "Add your description here"
 readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [
+    "datasets>=4.4.1",
+    "openvino>=2025.3.0",
+    "peft>=0.18.0",
     "sacrebleu>=2.5.1",
     "sentencepiece>=0.2.1",
     "torch>=2.9.0",
     "torchvision>=0.24.0",
     "tqdm>=4.67.1",
+    "transformers>=4.57.1",
+    "trl>=0.25.1",
+    "ultralytics>=8.3.228",
+    "unsloth>=2025.7.2",
 ]
